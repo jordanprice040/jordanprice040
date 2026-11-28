@@ -1,6 +1,6 @@
 ## Hi, I'm Jordan Price
 
-I'm a Computer Science senior at the University of Florida, graduating in December 2026. I like building machine learning that has to work inside a real system, not just in a notebook, and I've spent the last year on AI agents that stay within budgets and ask a person before they act. I'm looking for software engineering and data science / AI roles.
+I'm a Computer Science senior at the University of Florida, graduating in December 2026. I like building practical Artificial Intelligence and Machine Learning projects, and I've spent the last year on AI agents that stay within budgets and ask a person before they act. I'm looking for software engineering and data science / ML / AI roles.
 
 ### Featured projects
 
