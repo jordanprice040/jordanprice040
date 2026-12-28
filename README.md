@@ -13,7 +13,7 @@ I graduated from the University of Florida with a B.S. in Computer Science in De
 
 ### Skills
 
-C++, Python, TypeScript/JavaScript, SQL · React, Node.js, Express · PostgreSQL, MongoDB, SQLite · scikit-learn, pandas, NumPy · Kafka, Docker, GitHub Actions
+C++, Python, Java, TypeScript/JavaScript, SQL · React, Node.js, Express · PostgreSQL, MongoDB, SQLite · scikit-learn, pandas, NumPy · NLP: spaCy, NLTK, Hugging Face Transformers · Kafka, Docker, GitHub Actions
 
 ### Contact
 
